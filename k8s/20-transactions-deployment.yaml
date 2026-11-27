@@ -19,7 +19,7 @@ spec:
         - name: ghcr-creds
       containers:
         - name: transactions
-          image: ghcr.io/timurkarimovrrc/module_6_part3-transactions:361e3c6257fcc48b29928287c439b36feb292590
+          image: ghcr.io/timurkarimovrrc/module_6_part3-transactions:44e50f61b603262fb7aaaa2ee5d38aff6071f26f
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
